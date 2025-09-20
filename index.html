@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hướng dẫn đăng nhập và cài đặt Microsoft 365</title>
+  <style>
+    :root{
+      --blue:#2b579a;
+      --accent:#1f4b99;
+      --muted:#6b7280;
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --note-bg:#fff8e6;
+      --danger:#b91c1c;
+      font-family: "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    body{
+      margin:0;
+      background:linear-gradient(180deg, #f3f6fb 0%, var(--bg) 100%);
+      color:#111827;
+      padding:28px;
+      box-sizing:border-box;
+    }
+
+    .container{
+      max-width:880px;
+      margin:0 auto;
+      background:var(--card);
+      border-radius:14px;
+      box-shadow:0 8px 30px rgba(16,24,40,0.08);
+      overflow:hidden;
+      border:1px solid rgba(43,87,154,0.06);
+    }
+
+    header{
+      display:flex;
+      gap:18px;
+      align-items:center;
+      padding:28px 32px;
+      background:linear-gradient(90deg, rgba(43,87,154,0.06), rgba(31,75,153,0.02));
+    }
+    .brand{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+    .logo{
+      width:64px;
+      height:64px;
+      border-radius:10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(180deg,#ffffff,#f1f5fb);
+      box-shadow:0 4px 10px rgba(43,87,154,0.06);
+      border:1px solid rgba(43,87,154,0.06);
+    }
+    .logo svg{width:44px;height:44px;display:block;}
+    h1{
+      margin:0;
+      font-size:20px;
+      color:var(--blue);
+      line-height:1.15;
+    }
+    .subtitle{
+      margin:4px 0 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    main{padding:28px 32px 40px 32px;}
+    .chip{
+      background:#f1f5fb;
+      color:var(--accent);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      border:1px solid rgba(31,75,153,0.06);
+    }
+
+    .steps{margin-top:8px;}
+    .step{
+      display:flex;
+      gap:18px;
+      align-items:flex-start;
+      margin-bottom:18px;
+    }
+    .step .num{
+      min-width:46px;
+      height:46px;
+      border-radius:10px;
+      background:linear-gradient(180deg,var(--blue),var(--accent));
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      box-shadow:0 6px 18px rgba(43,87,154,0.12);
+      font-size:15px;
+    }
+    .step .content h3{margin:0 0 6px 0;font-size:15px;color:#0f172a;}
+    .step .content p{margin:0;color:var(--muted);font-size:14px;line-height:1.6;}
+
+    .link{color:var(--accent);text-decoration:underline;font-weight:600;}
+
+    .note{
+      margin-top:20px;
+      padding:14px;
+      background:var(--note-bg);
+      border-left:4px solid rgba(255,178,0,0.9);
+      border-radius:8px;
+      color:#3b3a30;
+      font-size:14px;
+      line-height:1.55;
+    }
+
+    .warn{
+      margin-top:12px;
+      padding:12px;
+      background:#fff0f0;
+      border-left:4px solid var(--danger);
+      color:var(--danger);
+      border-radius:8px;
+      font-size:13px;
+    }
+
+    footer{
+      padding:18px 32px;
+      border-top:1px solid rgba(16,24,40,0.04);
+      font-size:13px;
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    @media print{
+      body{background:white;padding:0;}
+      .container{box-shadow:none;border-radius:0;border:0;}
+      header{background:transparent;padding:0 0 10px 0;}
+      footer{display:none;}
+      .logo{display:none;}
+      .step .num{display:inline-block;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" style="flex:1;">
+        <div class="logo">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="6" width="40" height="40" fill="#f35325" rx="6"/>
+            <rect x="54" y="6" width="40" height="40" fill="#81bc06" rx="6"/>
+            <rect x="6" y="54" width="40" height="40" fill="#05a6f0" rx="6"/>
+            <rect x="54" y="54" width="40" height="40" fill="#ffba08" rx="6"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Hướng dẫn đăng nhập và cài đặt Microsoft 365</h1>
+          <div class="subtitle">Tài khoản: <strong>machdien2025.onmicrosoft.com</strong></div>
+        </div>
+      </div>
+      <div class="chip">Microsoft 365</div>
+    </header>
+
+    <main>
+      <section class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div class="content">
+            <h3>Bước 1 — Truy cập trang Office</h3>
+            <p>Mở trình duyệt và vào: <a class="link" href="https://www.office.com/?omkt=vi-VN" target="_blank">https://www.office.com/?omkt=vi-VN</a>. Chọn <strong>Đăng nhập</strong>.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">2</div>
+          <div class="content">
+            <h3>Bước 2 — Chọn tuỳ chọn đăng nhập</h3>
+            <p>Chọn <strong>Sign-in Options</strong>.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">3</div>
+          <div class="content">
+            <h3>Bước 3 — Đăng nhập theo tổ chức</h3>
+            <p>Chọn <strong>Sign in to an organization</strong>, nhập tên miền <code>machdien2025.onmicrosoft.com</code>.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">4</div>
+          <div class="content">
+            <h3>Bước 4 — Nhập tài khoản & mã xác thực</h3>
+            <p>Đăng nhập bằng tài khoản/mật khẩu từ email. Hệ thống sẽ gửi mã 2 chữ số. Vui lòng gửi mã vào nhóm Webex hoặc reply email để Admin duyệt.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">5</div>
+          <div class="content">
+            <h3>Bước 5 — Tải và cài đặt Microsoft 365</h3>
+            <p>Chọn <strong>Ứng dụng</strong> ở thanh trái → <strong>Cài đặt ứng dụng</strong> → <strong>Cài đặt Microsoft 365</strong>. Tải về file <code>setup.exe</code> trong thư mục Downloads và cài đặt.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="note">
+        <strong>Lưu ý quan trọng:</strong>
+        <ul>
+          <li>Nếu đã có Microsoft 365 nhưng chưa có bản quyền → chỉ cần đăng nhập, không cần tải lại.</li>
+          <li>Nếu đang dùng Office crack hoặc bản cũ (20XX) → hoặc cài thêm, hoặc gỡ bản crack rồi cài bản chính thức.</li>
+        </ul>
+      </div>
+
+      <div class="warn">
+        Nếu quá trình đăng nhập gặp lỗi hoặc khác biệt, vui lòng liên hệ Admin để được hỗ trợ.
+      </div>
+    </main>
+
+    <footer>
+      <div>Soạn bởi: <strong>Admin — machdien2025</strong></div>
+      <div>Liên hệ hỗ trợ: <a class="link" href="mailto:dnguyen09@student.ysu.edu">dnguyen09@student.ysu.edu</a></div>
+    </footer>
+  </div>
+</body>
+</html>
